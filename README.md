@@ -56,20 +56,6 @@ class Exeoss:
 
 </div>
 
-## `CONTRIBUTIONS`
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=devexeoss&bg_color=000000&color=ff3030&line=ff3030&point=ffffff&area=true&hide_border=true" width="100%"/>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff2020,100:050505&height=100&section=footer"/>
-
 **`EXEOSS // SYSTEM ONLINE`**
 
 <sub>Building my future, one line of code at a time.</sub>
