@@ -13,7 +13,7 @@
 
 ---
 
-## `01 // WHOAMI`
+## `WHOAMI`
 
 ```python
 class Exeoss:
@@ -28,7 +28,7 @@ class Exeoss:
         return "Learning something new every day."
 ```
 
-## `02 // ABOUT ME`
+## `ABOUT ME`
 
 - Currently learning programming and development.
 - Interested in Python and web development.
@@ -36,7 +36,7 @@ class Exeoss:
 - Building personal projects and improving my skills.
 - Always curious. Always learning.
 
-## `03 // TECH STACK`
+## `TECH STACK`
 
 <div align="center">
 
@@ -44,7 +44,7 @@ class Exeoss:
 
 </div>
 
-## `04 // GITHUB STATISTICS`
+## `GITHUB STATISTICS`
 
 <div align="center">
 
@@ -56,7 +56,7 @@ class Exeoss:
 
 </div>
 
-## `05 // CONTRIBUTIONS`
+## `CONTRIBUTIONS`
 
 <div align="center">
 
@@ -75,3 +75,4 @@ class Exeoss:
 <sub>Building my future, one line of code at a time.</sub>
 
 </div>
+
