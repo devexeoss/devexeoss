@@ -4,7 +4,7 @@
 <tr>
 <td width="220" align="center" valign="middle">
 
-<img src="./preview.webp" alt="EXEOSS" width="200"/>
+<img src="./cat_pixel.png" alt="EXEOSS" width="200"/>
 
 </td>
 <td valign="middle">
