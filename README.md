@@ -90,15 +90,27 @@ if __name__ == "__main__":
 
 ## `> MY COMPANION`
 
-<div align="center">
+<table align="center">
+<tr>
+<td width="280" align="center">
 
-<img src="./cat.jpg" alt="My cat saying hi" width="260"/>
+<img src="./cat_pixel.png" alt="Pixel cat" width="260"/>
 
-<br>
+</td>
+<td>
 
-`cat.status = "debugging my life with one paw in the air"`
+```text
+> SUBJECT .......... CAT
+> CLASS ............ DEBUGGING ASSISTANT
+> STATUS ........... PAW RAISED // ONLINE
+> SKILLS ........... NAPPING, KEYBOARD WALKING
+> BUGS CAUSED ...... TOO MANY TO COUNT
+> MOOD ............. HIGH FIVE
+```
 
-</div>
+</td>
+</tr>
+</table>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff2020,100:050505&height=2&section=header" width="100%"/>
 
