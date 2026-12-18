@@ -104,20 +104,6 @@ if __name__ == "__main__":
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff2020,100:050505&height=2&section=header" width="100%"/>
 
-## `> CONNECT`
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-devexeoss-0d0d0d?style=flat-square&logo=github&logoColor=ff3030)](https://github.com/devexeoss)
-
-<br>
-
-> *"First, solve the problem. Then, write the code."*
-
-</div>
-
-<br>
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff2020,50:350000,100:050505&height=120&section=footer&text=EXEOSS%20//%20SYSTEM%20ONLINE&fontSize=18&fontColor=ff3030&fontAlignY=70&animation=fadeIn" width="100%"/>
