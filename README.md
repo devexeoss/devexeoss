@@ -1,14 +1,30 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:350000,100:ff2020&height=200&section=header&text=EXEOSS&fontSize=60&fontColor=ff3030&fontAlignY=38&desc=//%20code%20%C2%B7%20learn%20%C2%B7%20build&descAlignY=58&descSize=16&animation=fadeIn&font=Press%20Start%202P" width="100%"/>
+<table>
+<tr>
+<td width="220" align="center" valign="middle">
 
-<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=20&duration=3000&pause=1000&color=FF3030&center=true&vCenter=true&width=520&height=45&lines=ASPIRING+DEVELOPER;PYTHON+%7C+WEB+DEVELOPMENT;LINUX+ENTHUSIAST;BUILDING+MY+FUTURE..." alt="Typing SVG" />
+<img src="./preview.webp" alt="EXEOSS" width="200"/>
 
-<br><br>
+</td>
+<td valign="middle">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff2020,100:050505&height=4&section=header" width="100%"/>
+
+<h1>EXEOSS</h1>
+
+<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=18&duration=3000&pause=1000&color=FF3030&vCenter=true&width=420&height=40&lines=ASPIRING+DEVELOPER;PYTHON+%7C+WEB+DEVELOPMENT;LINUX+ENTHUSIAST;BUILDING+MY+FUTURE..." alt="Typing SVG" />
+
+<br>
 
 [![GitHub](https://img.shields.io/badge/GitHub-devexeoss-0d0d0d?style=for-the-badge&logo=github&logoColor=ff3030&labelColor=0d0d0d&color=ff3030)](https://github.com/devexeoss)
 ![Status](https://img.shields.io/badge/STATUS-LEARNING-0d0d0d?style=for-the-badge&labelColor=0d0d0d&color=ff3030)
-![Focus](https://img.shields.io/badge/FOCUS-PYTHON%20%2B%20WEB-0d0d0d?style=for-the-badge&labelColor=0d0d0d&color=ff3030)
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,100:ff2020&height=4&section=header" width="100%"/>
+
+</td>
+</tr>
+</table>
 
 </div>
 
@@ -85,32 +101,6 @@ if __name__ == "__main__":
 <img src="https://streak-stats.demolab.com?user=devexeoss&theme=dark&hide_border=true&background=0D0D0D&ring=ff3030&fire=ff3030&currStreakLabel=ff3030&currStreakNum=cccccc&sideNums=cccccc&sideLabels=cccccc&dates=888888&border_radius=10" width="70%"/>
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff2020,100:050505&height=2&section=header" width="100%"/>
-
-## `> MY COMPANION`
-
-<table align="center">
-<tr>
-<td width="280" align="center">
-
-<img src="./cat_pixel.png" alt="Pixel cat" width="260"/>
-
-</td>
-<td>
-
-```text
-> SUBJECT .......... CAT
-> CLASS ............ DEBUGGING ASSISTANT
-> STATUS ........... PAW RAISED // ONLINE
-> SKILLS ........... NAPPING, KEYBOARD WALKING
-> BUGS CAUSED ...... TOO MANY TO COUNT
-> MOOD ............. HIGH FIVE
-```
-
-</td>
-</tr>
-</table>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff2020,100:050505&height=2&section=header" width="100%"/>
 
